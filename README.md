@@ -91,7 +91,7 @@ of rural population within each county.
 
 ### 4. Statistical Analysis
 
-- Conducted an independent two-sample t-test to evaluate
+- Conducted a Welch's independent two-sample t-test to evaluate
   differences in mean diabetes prevalence.
 - Calculated Pearson correlation coefficients for the
   overall dataset and each area type.
@@ -109,10 +109,12 @@ of rural population within each county.
 The overall correlation between food insecurity and
 diabetes prevalence was approximately 0.743.
 
-The independent two-sample t-test produced a p-value
-of approximately 0.00000938, indicating a statistically
-significant difference in mean diabetes prevalence
-between rural and urban counties.
+Welch's independent two-sample t-test was conducted to evaluate 
+the difference in mean diabetes prevalence between rural and 
+urban counties without assuming equal population variances.
+The test produced a t-statistic of 4.431 and a p-value of 
+0.0000097656, indicating a statistically significant difference 
+in mean diabetes prevalence between the two groups.
 
 Food insecurity and diabetes prevalence exhibited
 a strong positive correlation in both area types.
